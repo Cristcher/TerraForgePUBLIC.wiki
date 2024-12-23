@@ -1,6 +1,5 @@
 <head>
     <meta charset="UTF-8">
-    <title>TerraForge - Пользовательский гайд</title>
 </head>
 <body>
     <h1>TerraForge - Procedural Terrain Generation</h1>
