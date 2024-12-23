@@ -2,7 +2,7 @@
     <meta charset="UTF-8">
 </head>
 <body>
-    <h1>TerraForge - Procedural Terrain Generation</h1>
+    <h1>TerraForge - User Guide</h1>
     <hr>
     <p>Эта программа генерирует реалистичный ландшафт с использованием шума Перлина.</p>
     <h2>Features:</h2>
